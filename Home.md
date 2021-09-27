@@ -1,0 +1,3 @@
+# Official Luminaria Wiki
+
+Under Construction! Check back soon...
