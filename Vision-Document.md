@@ -2,7 +2,6 @@
 ### Art
 - Daria Boudreau
 - Sam Pham
-- Julius Rodriguez
 - Jackson Whitacre
 - Jeremiah Green
 
